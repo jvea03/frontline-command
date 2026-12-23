@@ -4,7 +4,7 @@ A wacky papercraft lane battler that runs in any web browser, on a computer, tab
 
 **Play it: https://jvea03.github.io/frontline-command/**
 
-Armies from every era fall out of a broken time portal. Drop cards onto the battlefield, knock down two enemy bunkers, then flatten their HQ. There are 57 cards to pull from packs and level up, 8 maps, and a 32-mission campaign with boss fights.
+Armies from every era fall out of a broken time portal. Drop cards onto the battlefield, knock down two enemy bunkers, then flatten their HQ. There are 65 cards to pull from packs and level up, 12 maps, and a 32-mission campaign with boss fights.
 
 ## Controls
 
