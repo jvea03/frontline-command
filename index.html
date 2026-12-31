@@ -1,7 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html class="lga-seo" lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Frontline Command</title>
 <meta name="claude:search" content="Frontline Command is a wacky lane battler and tower rush game set in a handmade paper-craft world. Armies from every era fight as scissor-cut card standees with googly eyes: cavemen, knights, wizards, pirates, tanks and a party-hat monster called Kaiju Kevin. Players drop cards onto a river battlefield to knock down cardboard box bunkers before time runs out. It has 65 cards to pull from packs and level up, unlockable skins, twelve papercut maps and a 32-mission campaign with legendary bosses, all moving like stop-motion.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Londrina+Solid&display=swap" rel="stylesheet">
@@ -194,7 +193,35 @@ button,.mix input{touch-action:manipulation}#app,.ov{-webkit-touch-callout:none}
 .ofc em{font-style:normal;font-weight:800;margin:auto 0;padding:2px 4px}.ofc .up{width:100%;border-radius:0;flex:none;font-size:14px;padding:0;white-space:nowrap}.oc.nw .ofc{background-color:#ffe9a8}.oc.nw .ofc em{color:#b3261e;font:400 19px/1 var(--disp)}
 @media (max-width:560px){#tabs .btn{flex-basis:40%}.oc{width:104px;height:208px}.ofc .art{height:74px}.ofc .art img{height:72px}#og{gap:10px 8px}#miss{grid-template-columns:repeat(3,minmax(0,1fr))}#open{padding:12px 8px}}
 </style><script src="/games/info.js" defer></script>
+<title>Frontline Command: Papercraft Battler | Free Online Game</title>
+<meta name="description" content="Drop paper-craft army cards onto a river battlefield, knock down two bunkers and flatten the HQ. A free lane battler with a 32-mission campaign.">
+<link rel="canonical" href="https://jvea03.github.io/frontline-command/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Frontline Command: Papercraft Battler | Free Online Game">
+<meta property="og:description" content="Drop paper-craft army cards onto a river battlefield, knock down two bunkers and flatten the HQ. A free lane battler with a 32-mission campaign.">
+<meta property="og:url" content="https://jvea03.github.io/frontline-command/">
+<meta property="og:image" content="https://jvea03.github.io/games/art/front.webp">
+<meta property="og:image:alt" content="Frontline Command cover art">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Frontline Command: Papercraft Battler | Free Online Game">
+<meta name="twitter:description" content="Drop paper-craft army cards onto a river battlefield, knock down two bunkers and flatten the HQ. A free lane battler with a 32-mission campaign.">
+<meta name="twitter:image" content="https://jvea03.github.io/games/art/front.webp">
+<meta name="twitter:image:alt" content="Frontline Command cover art">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Frontline Command","description":"Drop paper-craft army cards onto a river battlefield, knock down two bunkers and flatten the HQ. A free lane battler with a 32-mission campaign.","url":"https://jvea03.github.io/frontline-command/","image":"https://jvea03.github.io/games/art/front.webp","genre":"Strategy","gamePlatform":"Web browser","applicationCategory":"Game","operatingSystem":"Any","publisher":{"@type":"Organization","name":"The Little Guy Games"},"isAccessibleForFree":true,"playMode":"SinglePlayer"}</script>
+<style id="lga-landing-css">
+html.lga-seo,html.lga-seo body{height:auto!important;min-height:100%;overflow-x:hidden!important;overflow-y:auto!important}
+#lga-stage{position:relative;width:100%;height:100vh;height:100dvh;overflow:hidden;transform:translateZ(0)}
+#lga-about{box-sizing:border-box;max-width:760px;margin:0 auto;padding:20px 16px 32px;font:600 16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#14233f;background:#fff8e4}
+#lga-about h1,#lga-about h2{margin:0 0 8px;font-size:1.35rem;line-height:1.2}
+#lga-about p{margin:0 0 10px}
+#lga-about img{display:block;width:min(280px,100%);height:auto;border-radius:12px;margin:0 0 12px}
+#lga-about a{color:#1a5fae}
+</style>
 </head><body>
+<div id="lga-stage">
+
 <div id="app">
   <div id="top">
     <div class="side"><div class="stars" id="st0"></div><div class="tag">You</div></div>
@@ -213,7 +240,7 @@ button,.mix input{touch-action:manipulation}#app,.ov{-webkit-touch-callout:none}
 
 <div class="ov show" id="menu"><div id="mbox">
   <div id="hero"><canvas id="par"></canvas></div>
-  <h1 id="logo" aria-label="Frontline Command"></h1>
+  <h1 id="logo" aria-label="Frontline Command">Frontline Command</h1>
   <p>A time portal broke and every army in history fell out. Knock down two enemy bunkers, then flatten their HQ.</p>
   <div class="row" id="tabs"><button class="btn" id="t-camp">Campaign</button><button class="btn" id="t-quick">Quick battle</button><button class="btn" id="t-deck">Armory</button><button class="btn" id="t-packs">Packs</button></div>
   <div class="mix" role="group" aria-label="Sound"><label>Music<input type="range" min="0" max="100" step="5" data-v="mu"></label><label>Effects<input type="range" min="0" max="100" step="5" data-v="fx"></label><button class="btn mt"></button></div>
@@ -1666,7 +1693,7 @@ function draw(){
 const cardsEl=$('#cards');let lastHand='';
 function renderHand(){
  const h=G.hand[0];lastHand=h.join()+G.sel;
- cardsEl.innerHTML=h.map((k,i)=>`<button class="card${G.sel===i?' sel':''}" data-i="${i}" aria-label="${DEF[k].n}, cost ${DEF[k].c}" style="--e:${ERA[era(k)][1]}"><div class="fill"></div><b class="cost">${DEF[k].c}</b><i class="lv">Lv${lvOf(k)}</i><img src="${icon(k)}" alt=""><span>${DEF[k].n}</span></button>`).join('');
+ cardsEl.innerHTML=h.map((k,i)=>`<button class="card${G.sel===i?' sel':''}" data-i="${i}" aria-label="${DEF[k].n}, cost ${DEF[k].c}" style="--e:${ERA[era(k)][1]}"><div class="fill"></div><b class="cost">${DEF[k].c}</b><i class="lv">Lv${lvOf(k)}</i><img src="${icon(k)}" alt="Frontline Command"><span>${DEF[k].n}</span></button>`).join('');
  $('#next').innerHTML=`<img src="${icon(G.q[0][0])}" alt="${DEF[G.q[0][0]].n}">`;
 }
 function drawStars(){for(const i of[0,1])$('#st'+i).innerHTML=[0,1,2].map(j=>`<i class="${j<G.stars[i]?'on':''}">★</i>`).join('')}
@@ -1728,7 +1755,7 @@ function renderModes(){
  const fr=free[0]+free[1];$("#t-packs").textContent="Packs"+(fr?` (${fr} free)`:"");
  for(const v of["camp","quick","deck","packs"]){$('#v-'+v).hidden=view!==v;$('#t-'+v).classList.toggle('on',view===v);$('#t-'+v).setAttribute('aria-pressed',view===v)}
  const got=Object.values(camp).reduce((a,b)=>a+b,0);$('#cs').textContent=got+' of 96 stars';
- if(view==='camp')$('#chs').innerHTML=CAMP.map((ch,c)=>{const M=MAPS[ch.map],on=open(c*3);return`<div class="ch${on?'':' off'}"><div class="strip" style="background-image:url(${thumb(ch.map)})"><img src="${icon(ch.leg.k)}" alt="" class="lg"><img src="${icon(ch.boss.k,2)}" alt=""></div><h3 style="--e:${ERA[ch.era][1]}">${ERA[ch.era][0]}</h3><p>${M.n}. ${M.tw}.</p>${[...ch.m,[DEF[ch.leg.k].n,'leg']].map(([n,ty],j)=>{const i=j===3?24+c:c*3+j,o=open(i),s=camp[i]||0;return`<button class="ms${pickM===i?' on':''}" data-m="${i}"${o?'':' disabled'} aria-pressed="${pickM===i}"><b>${j===3?'★':i+1}</b><span>${n}<small>${TY[ty]}</small></span>${o?`<em aria-label="${s} of 3 stars">${[0,1,2].map(q=>`<i class="${q<s?'on':''}">★</i>`).join('')}</em>`:'<svg width="20" height="22" viewBox="0 0 20 22" role="img" aria-label="Locked"><path d="M5 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="#6f6285" stroke-width="3"/><rect x="2" y="10" width="16" height="11" rx="3" fill="#6f6285"/></svg>'}</button>`}).join('')}</div>`}).join('');
+ if(view==='camp')$('#chs').innerHTML=CAMP.map((ch,c)=>{const M=MAPS[ch.map],on=open(c*3);return`<div class="ch${on?'':' off'}"><div class="strip" style="background-image:url(${thumb(ch.map)})"><img src="${icon(ch.leg.k)}" alt="Frontline Command" class="lg"><img src="${icon(ch.boss.k,2)}" alt="Frontline Command"></div><h3 style="--e:${ERA[ch.era][1]}">${ERA[ch.era][0]}</h3><p>${M.n}. ${M.tw}.</p>${[...ch.m,[DEF[ch.leg.k].n,'leg']].map(([n,ty],j)=>{const i=j===3?24+c:c*3+j,o=open(i),s=camp[i]||0;return`<button class="ms${pickM===i?' on':''}" data-m="${i}"${o?'':' disabled'} aria-pressed="${pickM===i}"><b>${j===3?'★':i+1}</b><span>${n}<small>${TY[ty]}</small></span>${o?`<em aria-label="${s} of 3 stars">${[0,1,2].map(q=>`<i class="${q<s?'on':''}">★</i>`).join('')}</em>`:'<svg width="20" height="22" viewBox="0 0 20 22" role="img" aria-label="Locked"><path d="M5 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="#6f6285" stroke-width="3"/><rect x="2" y="10" width="16" height="11" rx="3" fill="#6f6285"/></svg>'}</button>`}).join('')}</div>`}).join('');
  if(view==='quick')$('#maps').innerHTML=[['random',{n:'Surprise me',tw:'A different map every battle'}],...Object.entries(MAPS)].map(([k,M])=>`<button class="mp${mapSel===k?' on':''}" data-map="${k}" aria-pressed="${mapSel===k}"><div class="strip" style="background-image:${k==='random'?['valley','fjord','candy'].map(q=>`url(${thumb(q)})`).join():`url(${thumb(k)})`}${k==='random'?';background-size:34% auto;background-position:0 50%,50% 50%,100% 50%':''}"></div><b>${M.n}</b><small>${M.tw}</small></button>`).join('');
  const full=deck.length===8,m=mission(pickM);$('#play').disabled=!full;$('#play').textContent=mode==='camp'?'Start mission':'Battle';
  $('#info').innerHTML=!full?'<b>Your deck needs 8 cards</b>Add some in the armory.':mode==='camp'?`<b>${m.leg?'':pickM+1+'. '}${m.n}</b>${m.leg?m.leg.tip:GOAL[m.type][0]}. Enemy level ${Math.round(m.lv)}.`:`<b>${MAPS[mapSel]?MAPS[mapSel].n:'Surprise map'}</b>${DIFFS[diff].n} enemy, three minutes.`;
@@ -1741,13 +1768,13 @@ function renderMenu(){
  renderModes();if(view==='packs')renderPacks();if(view==='camp'||view==='packs')return void($('#medals').textContent=medals+' medals');
  $('#diff').innerHTML=DIFFS.map((d,i)=>`<button class="btn${i===diff?' on':''}" data-d="${i}">${d.n}</button>`).join('');
  $('#medals').textContent=medals+' medals';$('#dc').textContent=deck.length+' of 8';$('#sc').textContent=Object.keys(SKINS).reduce((a,k)=>a+skN(k),0)+' of '+Object.keys(SKINS).length*3+' skins unlocked.';
- $('#slots').innerHTML=Array.from({length:8},(_,i)=>{const k=deck[i];return k?`<button class="slot" data-k="${k}" aria-label="Remove ${DEF[k].n}" style="--e:${ERA[era(k)][1]}"><img src="${icon(k)}" alt=""></button>`:'<div class="slot"></div>'}).join('');
+ $('#slots').innerHTML=Array.from({length:8},(_,i)=>{const k=deck[i];return k?`<button class="slot" data-k="${k}" aria-label="Remove ${DEF[k].n}" style="--e:${ERA[era(k)][1]}"><img src="${icon(k)}" alt="Frontline Command"></button>`:'<div class="slot"></div>'}).join('');
  $('#eras').innerHTML=[['all',['All eras','#ffcb3d']],...Object.entries(ERA)].map(([k,[n,c]])=>`<button class="btn${ef===k?' on':''}" data-era="${k}" style="--e:${c}">${n}</button>`).join('');
  const nr=POOL.filter(ready).length,la=$('#lvall');la.hidden=!nr;la.textContent=`Level up everything ready (${nr})`;la.style.marginBottom='4px';
  $('#pool').innerHTML=POOL.filter(k=>ef==='all'||era(k)===ef).sort((a,b)=>hasCard(b)-hasCard(a)).map(k=>{const d=DEF[k],lv=lvOf(k),m=1+.1*(lv-1),R=Math.round,own=hasCard(k);
   const st=d.hp?`${R(d.hp*m)} health${d.cnt>1?' ×'+d.cnt:''}, ${R(d.dmg*m)} damage`:d.heal?`Heals ${R(d.heal*m)}`:`${R(d.dmg*m)} damage`;
-  if(!own)return`<div class="pc lkd" style="--e:${ERA[era(k)][1]}"><i class="cost">${d.c}</i><div class="pick"><div class="art"><img src="${icon(k)}" alt=""></div>${rr(k)}<b>${d.n}</b><small>${d.desc}</small></div><button class="up" disabled>Find it in packs</button></div>`;
-  return`<div class="pc${deck.includes(k)?' on':''}" style="--e:${ERA[era(k)][1]}"><i class="cost">${d.c}</i><i class="lv">Lv ${lv}</i><button class="pick" data-k="${k}" aria-pressed="${deck.includes(k)}"><div class="art"><img src="${icon(k)}" alt=""></div>${rr(k)}<b>${d.n}</b><small>${d.desc}</small><em>${st}</em></button>${SKINS[k]?`<button class="skb" data-w="${k}" aria-label="Skins for ${d.n}, ${skN(k)} of 3 unlocked">Skins<span>${skN(k)} of 3</span></button>`:''}${upBtn(k)}</div>`}).join('');
+  if(!own)return`<div class="pc lkd" style="--e:${ERA[era(k)][1]}"><i class="cost">${d.c}</i><div class="pick"><div class="art"><img src="${icon(k)}" alt="Frontline Command"></div>${rr(k)}<b>${d.n}</b><small>${d.desc}</small></div><button class="up" disabled>Find it in packs</button></div>`;
+  return`<div class="pc${deck.includes(k)?' on':''}" style="--e:${ERA[era(k)][1]}"><i class="cost">${d.c}</i><i class="lv">Lv ${lv}</i><button class="pick" data-k="${k}" aria-pressed="${deck.includes(k)}"><div class="art"><img src="${icon(k)}" alt="Frontline Command"></div>${rr(k)}<b>${d.n}</b><small>${d.desc}</small><em>${st}</em></button>${SKINS[k]?`<button class="skb" data-w="${k}" aria-label="Skins for ${d.n}, ${skN(k)} of 3 unlocked">Skins<span>${skN(k)} of 3</span></button>`:''}${upBtn(k)}</div>`}).join('');
 }
 /* ---------- card packs ---------- */
 const PKS=[{n:'Paper pack',cost:100,c:5,d:'5 cards. One is always for your deck.'},{n:'Mega pack',cost:240,c:12,d:'12 cards. One is always for your deck, and one is always Epic or better.'}];
@@ -1778,10 +1805,10 @@ function packImg(b){if(PIMG[b])return PIMG[b];const h={},f=b?'#8a5cd6':'#ff6a55'
  return PIMG[b]=h.v.toDataURL()}
 const rr=k=>`<span class="rr" style="--r:${RAR[rar(k)][1]}">${RAR[rar(k)][0]}</span>`;
 function renderPacks(){
- $('#pks').innerHTML=PKS.map((p,b)=>{const f=free[b],ok=f||medals>=p.cost;return`<div class="pk"><img src="${packImg(b)}" alt=""><h3>${p.n}</h3><p>${p.d}</p><button class="btn" data-pk="${b}"${ok?'':' disabled'}>${f?`Open free pack${f>1?` (${f} left)`:''}`:ok?`Open for ${p.cost} medals`:`${p.cost} medals, ${p.cost-medals} to go`}</button></div>`}).join('');
+ $('#pks').innerHTML=PKS.map((p,b)=>{const f=free[b],ok=f||medals>=p.cost;return`<div class="pk"><img src="${packImg(b)}" alt="Frontline Command"><h3>${p.n}</h3><p>${p.d}</p><button class="btn" data-pk="${b}"${ok?'':' disabled'}>${f?`Open free pack${f>1?` (${f} left)`:''}`:ok?`Open for ${p.cost} medals`:`${p.cost} medals, ${p.cost-medals} to go`}</button></div>`}).join('');
  $('#odds').innerHTML=Object.values(RAR).map(r=>`<span class="rr" style="--r:${r[1]}">${r[0]} ${r[3]}%</span>`).join('');
  const m=POOL.filter(k=>!hasCard(k));$('#cc').textContent=POOL.length-m.length+' of '+POOL.length;$('#mt').textContent=m.length?'Still to find:':'You have found every unit. Nice work!';
- $('#miss').innerHTML=m.map(k=>`<div class="mi"><img src="${icon(k)}" alt="">${DEF[k].n}<br>${rr(k)}</div>`).join('')}
+ $('#miss').innerHTML=m.map(k=>`<div class="mi"><img src="${icon(k)}" alt="Frontline Command">${DEF[k].n}<br>${rr(k)}</div>`).join('')}
 let OP=null;
 function openPack(b){
  if(free[b])free[b]--;else if(medals>=PKS[b].cost)medals-=PKS[b].cost;else return;
@@ -1794,7 +1821,7 @@ function tear(){const o=OP;if(!o||o.torn)return;o.torn=1;snd('rip');$('#opk').cl
   $('#og').innerHTML=o.got.map((g,i)=>`<div class="oc${'em'.includes(rar(g.k))||g.nw?' hot':''}${g.nw?' nw':''}" style="--i:${i};--r:${RAR[rar(g.k)][1]};--e:${ERA[era(g.k)][1]}"><button class="obk" data-o="${i}" aria-label="Turn over card ${i+1}">?</button><div class="ofc" inert></div></div>`).join('')},CALM?0:380)}
 const upBtn=k=>{const l=lvOf(k),c=cps[k]||0;if(l>=MAXL)return'<button class="up" disabled>Max level</button>';const n=needOf(k),y=c>=n;return`<button class="up${y?' rdy':''}" data-u="${k}" style="--v:${Math.min(100,c/n*100)}%"${y?'':' disabled'}>${y?`Level up`:`${c} of ${n} copies`}</button>`};
 function flipCard(i,q){const e=$('#og').children[i],o=OP,g=o&&o.got[i];if(!g||g.up)return;g.up=1;o.n++;
- const f=e.lastElementChild;f.innerHTML=`<div class="art"><img src="${icon(g.k)}" alt=""></div><b>${DEF[g.k].n}</b>${rr(g.k)}<em>${g.nw?'New unit!':g.cash?`+${g.cash} medals`:`+${g.q} cop${g.q>1?'ies':'y'}`}</em>${upBtn(g.k)}`;
+ const f=e.lastElementChild;f.innerHTML=`<div class="art"><img src="${icon(g.k)}" alt="Frontline Command"></div><b>${DEF[g.k].n}</b>${rr(g.k)}<em>${g.nw?'New unit!':g.cash?`+${g.cash} medals`:`+${g.q} cop${g.q>1?'ies':'y'}`}</em>${upBtn(g.k)}`;
  f.inert=false;e.firstElementChild.inert=true;e.classList.add('up2');
  snd('flip');const r=rar(g.k);if(g.nw||r==='m')snd('newcard',1);else if(r==='e')snd('epic',.9);
  if(o.n===o.got.length)setTimeout(()=>{if(OP===o)openDone()},q?0:450)}
@@ -1816,7 +1843,7 @@ function closeWard(){if(!wk)return;wk=null;$('#ward').classList.remove('show');r
 function renderWard(){
  const k=wk,on=wornN(k),st=eraStars(k),en=ERA[era(k)][0],l=lvOf(k),why=['',`${SKC} medals`,`${Math.min(st,SKS)} of ${SKS} era stars`,`Level ${Math.min(l,SKL)} of ${SKL}`];
  $('#wt').textContent=DEF[k].n;$('#wm').textContent=medals+' medals';
- $('#wg').innerHTML=[0,1,2,3].map(n=>{const h=hasSkin(k,n);return`<button class="wt${wn===n?' on':''}${h?'':' lk'}" data-n="${n}" aria-pressed="${wn===n}" style="--e:${ERA[era(k)][1]}"><div class="art"><img src="${icon(k,n)}" alt=""></div><b>${n?skin(k,n)[0]:'Classic'}</b><small>${on===n?'Wearing':h?'Unlocked':why[n]}</small></button>`}).join('');
+ $('#wg').innerHTML=[0,1,2,3].map(n=>{const h=hasSkin(k,n);return`<button class="wt${wn===n?' on':''}${h?'':' lk'}" data-n="${n}" aria-pressed="${wn===n}" style="--e:${ERA[era(k)][1]}"><div class="art"><img src="${icon(k,n)}" alt="Frontline Command"></div><b>${n?skin(k,n)[0]:'Classic'}</b><small>${on===n?'Wearing':h?'Unlocked':why[n]}</small></button>`}).join('');
  const h=hasSkin(k,wn),a=$('#wa');a.hidden=!h&&wn!==1;a.disabled=h?on===wn:medals<SKC;a.textContent=h?(on===wn?'Wearing':'Wear this'):`Unlock for ${SKC} medals`;
  $('#wh').textContent=h?'Skins change the look only. Strength stays the same.':wn===1?(medals<SKC?`You need ${SKC-medals} more medals. Win battles to earn them.`:'Buy it once, keep it forever.'):wn===2?`Earn ${SKS} stars in the ${en} campaign. You have ${st}.`:`Raise this card to level ${SKL}. It is level ${l} now.`;
 }
@@ -1870,4 +1897,12 @@ function loop(now){soundTick();BUD=16;const dt=Math.min(.05,(now-last)/1000);las
 const ro=new ResizeObserver(()=>{resize()});ro.observe($('#stage'));
 pickM=nextM();renderMenu();newGame();resize();requestAnimationFrame(loop);
 }
-</script></body></html>
+</script></div><!--lga-stage-->
+<section id="lga-about">
+<img src="https://jvea03.github.io/games/art/front.webp" alt="Frontline Command cover art" width="900" height="675">
+<h2>Frontline Command</h2>
+<p>Frontline Command is a papercraft lane battler. A time portal broke and every army in history fell out. Drop cards onto the field, knock down two enemy bunkers, then flatten their HQ. The campaign has 32 missions across eight eras, plus card packs and an armory.</p>
+<p><strong>How to play:</strong> Play on a phone, tablet or computer. Tap a card to select it, then place it on the battlefield. Tap a card in the armory to add or remove it from your deck.</p>
+<p><a href="https://jvea03.github.io/games/">Back to the Little Guy Arcade</a></p>
+</section>
+</body></html>
